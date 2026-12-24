@@ -1,38 +1,27 @@
-# Özgür Kavoğlu — Kurucu Direktör & CEO @ [Hexkod](https://hexkod.com/)
+# Hi, I'm Özgür Kavoğlu 👋
 
-**2010 yılından günümüze** dijital dönüşüm, yüksek performanslı web mimarisi, e-ticaret, SEO/GEO ve turizm gelir yönetimi alanlarında faaliyet gösteren teknoloji girişimcisi ve **[M-THN A2MS Core](https://hexkod.com/m-thn-a2ms/)** mimarı.
+**Founder & Principal Architect of [Hexkod](https://hexkod.com) · Creator of [A2MS (AI-to-AI Management System)](https://github.com/coder-ozgurkavoglu/a2ms-spec) & Hexkod M-THN**
 
-- 🌐 **Resmî Web Sitesi:** [https://hexkod.com/](https://hexkod.com/)
-- 👤 **Kurucu Özgeçmiş & E-E-A-T:** [Özgür Kavoğlu Executive CV](https://hexkod.com/ozgur-kavoglu-executive-cv/)
-- 🧠 **Mimari Manifesto:** [M-THN A2MS (AI-for-AI Management System)](https://hexkod.com/m-thn-a2ms/)
-- 📍 **Merkez Ofis:** Tire, İzmir, Türkiye
-- ✉️ **Kurumsal İletişim:** info@hexkod.com
+With **16+ years** of cross-disciplinary experience spanning web engineering, SEO/GEO, software architecture, and tourism revenue management (ADR, RevPAR, GOPPAR, OTA & direct booking systems), I build sovereign, zero-bloat web infrastructure designed for the Agentic Web.
 
 ---
 
-## 🚀 M-THN A2MS Core Nedir?
+### 🚀 Flagship Architecture: A2MS & Hexkod M-THN (`v2.0.0`)
+I defined the **A2MS (AI-to-AI Management System)** open protocol category and architected its 7-layer commercial reference engine **Hexkod M-THN**:
 
-**M-THN A2MS Core**, klasik eklenti-yoğun CMS platformlarının yarattığı performans ve güvenlik borcunu ortadan kaldırmak üzere **Hexkod** tarafından geliştirilen **kapalı kaynak** yeni nesil içerik ve bilgi düğümü çekirdeğidir.
-
-### Öne Çıkan Özellikler & Teknoloji Yığını
-- **Altyapı:** PHP 8.4 / 8.5, MySQL / MariaDB (PDO), sıfır harici CDN bağımlılıklı saf HTML/CSS/JS ön yüz
-- **Performans Hedefi:** Core Web Vitals öncelikli, **99 PageSpeed / 100 SEO / 100 Best Practices** mimarisi
-- **AI-for-AI & WebMCP:** Canlı Bilgi Düğümü (`llms.txt`, `llms-full.txt`, `.well-known/ard.json`, `.well-known/ai-catalog.json`) ve JSON-RPC 2.0 MCP sunucusu
-- **Hibrit AI Çekirdeği:** Yerel LLM + sunucu taraflı Bulut AI yönlendirmesi, sıkı mahremiyet modu ve insan onaylı **AI Onay Kuyruğu**
-- **SEO & GEO Otomasyonu:** Birleşik `@graph` JSON-LD (`Organization`, `ProfessionalService`, `Product`/`Offer`, `Service`, `FAQPage`, `BreadcrumbList`), yerleşik SEO Sağlık Denetçisi ve akıllı 301/410 yönlendirme yönetimi
-- **Yönetim & Güvenlik:** Canlı sayfa üzerinde blok düzenleme, Header/Footer yöneticisi, 5 genel sektör teması + 3 slaytlı Hero Slider, GO SMTP dinamik e-posta şablonları ve **Ed25519 dijital imzalı lisans koruması**
-
----
-
-## 🧭 Hexkod Ekosistemi & Ürünler
-
-- **Kurumsal Web & E-Ticaret:** [Hexkod P9 E-Ticaret & E-İhracat Paketleri](https://hexkod.com/paketler/)
-- **Turizm & Otelcilik:** [Hexkod P9 for Hotels & Gelir Yönetimi (RevPAR/GOPPAR)](https://hexkod.com/hizmetler/turizm-danismanligi/)
-- **Kurumsal Kaynak Planlama:** [QuantOS ERP](https://hexkod.com/hizmetler/erp-yazilimi/)
-- **SEO, GEO & Performans Pazarlama:** [SEO & SEM Hizmetleri](https://hexkod.com/hizmetler/seo-sem/)
-- **Referanslar & Vaka Çalışmaları:** [Yayınlı Referanslar](https://hexkod.com/referanslar/)
-- **Ücretsiz Dijital Araçlar:** [Hexkod Hesaplama Araçları](https://hexkod.com/araclar/)
+1. **M-THN Proof:** Native `libsodium` Ed25519 + W3C `did:web` (`/.well-known/did.json`) cryptographic web signing
+2. **M-THN Radar:** Zero-PII server-side AI bot & MCP agent telemetry
+3. **Single-URL HTTP Content Negotiation:** `Vary: Accept` serving 99 PageSpeed HTML, signed Markdown (~88–95% fewer tokens) & JSON on one canonical URL
+4. **Self-Healing GEO & Deterministic Quotes:** Human-approved AI gap closure + DB-backed `simulate_quote` MCP engine
+5. **M-THN Pact & Truth Ledger:** Zero-Blockchain SHA-256 + Ed25519 receipt chain (`/dogrula/`) & Human-in-the-Loop (HITL) A2A pact countersigning
+6. **M-THN Live Brief & BYO-AI:** 0 ms Ed25519-sealed executive quote cards (`/teklif/`) verifiable in the buyer's own ChatGPT, Claude, or Perplexity
+7. **M-THN Sovereign Gate & Commerce Mesh:** Origin-native 3-tier `HTTP 402` bot economy & commission-free Ed25519-signed A2A commerce federation (`/.well-known/a2ms-mesh.json`)
 
 ---
 
-> **Lisans Notu:** M-THN A2MS Core kaynak kodları ve çekirdek motoru **Hexkod**'a ait kapalı kaynaklı (proprietary) tescilli bir yazılımdır. Bu profil yalnızca ürün mimarisi, teknoloji özeti ve doğrulanabilir kurucu/marka bilgilerini paylaşmak amacıyla yayınlanmıştır.
+### 📂 Open Standards & Links
+- **Open Protocol Specification:** [`coder-ozgurkavoglu/a2ms-spec`](https://github.com/coder-ozgurkavoglu/a2ms-spec) *(Apache-2.0)*
+- **A2MS Architecture Manifesto (EN):** [hexkod.com/en/m-thn-a2ms/](https://hexkod.com/en/m-thn-a2ms/)
+- **A2MS Architecture Manifesto (TR):** [hexkod.com/m-thn-a2ms/](https://hexkod.com/m-thn-a2ms/)
+- **Executive Profile & CV:** [hexkod.com/ozgur-kavoglu-executive-cv/](https://hexkod.com/ozgur-kavoglu-executive-cv/)
+- **Commercial Licensing & Partnerships:** [info@hexkod.com](mailto:info@hexkod.com)
